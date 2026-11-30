@@ -52,5 +52,4 @@
 
 ## 📫 Contato
 
-- 💼 LinkedIn: [seu-linkedin](https://linkedin.com/in/seu-linkedin)
-- 📧 E-mail: seu-email@exemplo.com
+- 💼 LinkedIn: [linkedin](https://www.linkedin.com/in/bruno-alves-83414636b/)
